@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coding 77</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <style>
+      body {
+        background-color: #f7fff7;
+        font-family: "Poppins", sans-serif;
+        color: #2e2e2e;
+      }
+
+      /* Navbar */
+      .navbar {
+        background-color: #32cd32 !important;
+      }
+      .navbar-brand,
+      .nav-link {
+        color: white !important;
+        font-weight: 600;
+      }
+      .nav-link:hover {
+        color: #004d00 !important;
+      }
+
+      /* Carousel */
+      .carousel-caption h5 {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      .carousel-caption p {
+        color: #e8ffe8;
+      }
+
+      /* Section Headings */
+      h1.section-title {
+        color: #228b22;
+        font-weight: 700;
+        margin-bottom: 1rem;
+      }
+
+      /* Pricing Cards */
+      .card {
+        border: 2px solid #90ee90;
+      }
+      .card-header {
+        background-color: #d5ffd5;
+        color: #006400;
+        font-weight: 600;
+      }
+      .btn-primary {
+        background-color: #32cd32;
+        border: none;
+      }
+      .btn-primary:hover {
+        background-color: #2e8b57;
+      }
+      .btn-outline-primary {
+        border-color: #32cd32;
+        color: #32cd32;
+      }
+      .btn-outline-primary:hover {
+        background-color: #32cd32;
+        color: white;
+      }
+
+      /* Services */
+      .service-card {
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 128, 0, 0.2);
+      }
+
+      /* Contact */
+      .form-control {
+        border-color: #90ee90;
+      }
+      .form-control:focus {
+        border-color: #32cd32;
+        box-shadow: 0 0 5px #32cd32;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #004d00;
+        color: #d9ffd9;
+      }
+      footer a {
+        color: #90ee90;
+        text-decoration: none;
+      }
+      footer a:hover {
+        color: white;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .service-card img {
+        height: 250px; /* You can adjust this height (e.g., 220px, 300px) */
+        object-fit: cover; /* Ensures images fill the space without stretching */
+        border-bottom: 3px solid #32cd32; /* optional stylish separator */
+}
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Coding 77</a>
+        <button
+          class="navbar-toggler bg-light"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#our-prices">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#our-services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact-us">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="1.jpg" class="d-block w-100" alt="coding image 1" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Welcome to Coding 77</h5>
+            <p>We turn code into creativity.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="2.jpg" class="d-block w-100" alt="coding image 2" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Learn • Build • Grow</h5>
+            <p>Your journey to mastering technology starts here.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="3.jpg" class="d-block w-100" alt="coding image 3" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Join the Coding Revolution</h5>
+            <p>Empowering coders worldwide with passion and purpose.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <!-- Pricing Section -->
+    <section id="our-prices" class="py-5">
+      <div class="container text-center">
+        <h1 class="section-title">Pricing</h1>
+        <p class="text-muted mb-5">
+          Choose the plan that fits your needs. Start small, grow fast.
+        </p>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card shadow-sm">
+              <div class="card-header">Free</div>
+              <div class="card-body">
+                <h2 class="card-title">$0 <small>/mo</small></h2>
+                <ul class="list-unstyled my-3">
+                  <li>5 Projects</li>
+                  <li>1 GB Storage</li>
+                  <li>Email Support</li>
+                </ul>
+                <button class="btn btn-outline-primary w-100">Sign Up</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <div class="card-header">Pro</div>
+              <div class="card-body">
+                <h2 class="card-title">$15 <small>/mo</small></h2>
+                <ul class="list-unstyled my-3">
+                  <li>25 Projects</li>
+                  <li>10 GB Storage</li>
+                  <li>Priority Support</li>
+                </ul>
+                <button class="btn btn-primary w-100">Get Started</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow-sm">
+              <div class="card-header">Enterprise</div>
+              <div class="card-body">
+                <h2 class="card-title">$29 <small>/mo</small></h2>
+                <ul class="list-unstyled my-3">
+                  <li>Unlimited Projects</li>
+                  <li>50 GB Storage</li>
+                  <li>Dedicated Support</li>
+                </ul>
+                <button class="btn btn-primary w-100">Contact Us</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="our-services" class="py-5 bg-light">
+      <div class="container">
+        <h1 class="section-title text-center mb-5">Our Services</h1>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100">
+              <img src="service1.jpg" class="card-img-top" alt="Web Development" />
+              <div class="card-body">
+                <h5 class="card-title text-success">Web Development</h5>
+                <p class="card-text">Modern, responsive websites built with the latest technologies.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100">
+              <img src="service2.jpg" class="card-img-top" alt="Data Analytics" />
+              <div class="card-body">
+                <h5 class="card-title text-success">Data Analytics</h5>
+                <p class="card-text">Transform raw data into actionable insights and decisions.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100">
+              <img src="service3.jpg" class="card-img-top" alt="AI Solutions" />
+              <div class="card-body">
+                <h5 class="card-title text-success">AI Solutions</h5>
+                <p class="card-text">Leverage artificial intelligence to automate and innovate.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-us" class="py-5">
+      <div class="container">
+        <h1 class="section-title text-center mb-4">Contact Us</h1>
+        <form class="row g-3">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="First Name" required />
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Last Name" required />
+          </div>
+          <div class="col-12">
+            <input type="email" class="form-control" placeholder="Email Address" required />
+          </div>
+          <div class="col-12">
+            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+          </div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-primary mt-3 px-4">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+      <p>© 2025 Coding 77 | Designed with 💚 by Farhan</p>
+      <p><a href="#">Back to Top</a></p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
